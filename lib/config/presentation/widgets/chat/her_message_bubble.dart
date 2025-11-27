@@ -39,7 +39,7 @@ class _ImageBubble extends StatelessWidget {
     return ClipRRect(
       borderRadius: BorderRadius.circular(20),
       child: Image.network(
-        'https://images.findagrave.com/photos/2024/78/1831_3da6e859-fe1a-4f92-9be8-55c1777247b3.webp',
+        'https://i.pinimg.com/1200x/33/d0/b0/33d0b063831871a6d7106b2c0d4dd332.jpg',
         width: size.width * 0.7,
         height: 150,
         fit: BoxFit.cover,
