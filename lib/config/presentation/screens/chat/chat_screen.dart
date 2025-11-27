@@ -41,9 +41,9 @@ class _ChatView extends StatelessWidget {
           children: [
             Expanded(
               child: ListView.builder(
-                itemCount: chatProvider.message.length,
+                itemCount: chatProvider.messageList.length,
                 itemBuilder: (context, index) {
-                  final message = chatProvider.message[index];
+                  final message = chatProvider.messageList[index];
                   return (message.fromWho == FromWho.hers)
                       ? HerMessageBubble(message: message)
                       : MyMessageBubble(message: message);
@@ -51,7 +51,7 @@ class _ChatView extends StatelessWidget {
               ),
             ),
 
-            const MessageFieldBox(),
+            MessageFieldBox(onValue: chatProvider.sendMessage),
           ],
         ),
       ),
